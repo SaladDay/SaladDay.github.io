@@ -4,6 +4,7 @@
 <head>
   <title>Saladday(Luo Fanjing)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
   <link rel="stylesheet" href="static/w3.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="icon" href="data/logos/icon-removebg.png" type="image/x-icon">
@@ -25,12 +26,12 @@
       <a href="#biography" class="w3-bar-item w3-button">Biography</a>
       <a href="#education" class="w3-bar-item w3-button">Education</a>
       <a href="#publications" class="w3-bar-item w3-button">Publications</a>
+      <a href="#opensource" class="w3-bar-item w3-button">Open Source</a>
       <a href="#awards" class="w3-bar-item w3-button">Awards</a>
       <a href="#internships" class="w3-bar-item w3-button">Internships</a>
-      <a href="#services" class="w3-bar-item w3-button">Services</a>
     </div>
     <div class="w3-container">
-      <p style="font-family: italic"><b>( Last update: 2024.10.1 )</b></p>
+      <p style="font-family: italic"><b>( Last update: 2026.12.23 )</b></p>
     </div>
   </nav>
 
@@ -40,23 +41,22 @@
 
     
     <div class="w3-container w3-card w3-white w3-margin-bottom" id="biography">
-      <!-- <img src="data/LI_Jinsong.jpg" style="width:75px;" class="w3-circle w3-right w3-margin w3-hide-large"> -->
       <h2><b>Biography</b></h2>
 
-      I am a Pre-master's student at school of <a style="color: #0088cc" href="http://www.cst.zju.edu.cn/cstenglish/main.htm">software technology, Zhejiang University(ZJU)</a>, supervised by <a style="color: #0088cc" href="https://xing-hu.github.io/">Prof. Xing Hu</a>. 
-      Prior to these, I am expected to receive my Bachelor's degree in Computer Science and Technology from <a style="color: #0088cc" href="http://www.cs.cqu.edu.cn/ENGLISH/Home.htm">Chongqing University</a> in 2025.
+      I am a Master's student at <a style="color: #0088cc" href="https://www.zju.edu.cn/english/">Zhejiang University (ZJU)</a>, supervised by <a style="color: #0088cc" href="https://xing-hu.github.io/">Prof. Xing Hu</a>. 
+      Prior to this, I received my Bachelor's degree in Computer Science and Technology from <a style="color: #0088cc" href="http://www.cs.cqu.edu.cn/ENGLISH/Home.htm">Chongqing University</a> in 2025.
       <br>
       <br>My research interest includes: 
+      <br><b>◆ AI Agents &amp; Agent Infrastructure</b>
       <br><b>◆ AI for SE</b>
-      <br><b>◆ mining software repositories</b>
       <br>
       <br>Feel free to reach out to me for any form of communication or collaboration! 😊
-      <br><b>Email:</b>&nbsp; <span style="background: #d6eef8"> saladday@foxmail.com </span>&emsp;&emsp; <b>WeChat:</b>&nbsp; <span style="background: #d6eef8"> 1203511142 </span>
+      <br><b>Email:</b>&nbsp; <span style="background: #d6eef8"> fanjing.luo@zju.edu.cn </span>&emsp;&emsp; <b>WeChat:</b>&nbsp; <span style="background: #d6eef8"> 1203511142 </span>
       <br>
       <br><b>
-        <!-- <a style="color: #0088cc" href="https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&hl=zh-CN&user=4yD2aTkAAAAJ">Google Scholar</a> &emsp;&emsp; -->
-        <a style="color: #0088cc" href="https://www.zhihu.com/people/saladday0">Github</a> &emsp;&emsp; 
-        <a style="color: #0088cc" href="https://github.com/saladday">Zhihu</a> &emsp;&emsp; 
+        <a style="color: #0088cc" href="https://github.com/saladday">Github</a> &emsp;&emsp; 
+        <a style="color: #0088cc" href="https://x.com/saladday">X</a> &emsp;&emsp; 
+        <a style="color: #0088cc" href="https://www.zhihu.com/people/saladday0">Zhihu</a> &emsp;&emsp; 
       </b>
       <br>
       <br>
@@ -71,7 +71,7 @@
                     <td style="padding:5px" width="100px" align="center"><img src="data/logos/ZJU.png" width="100%"></td>
                     <td>
                         <b>Zhejiang University</b>
-                        <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Aug, 2025 - Jun, 2028 (Expected)</span>
+                        <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep, 2025 - Jun, 2028 (Expected)</span>
                         <br> M.E. in Electronic Information
                         <br> Advisor: Prof. <a style="color: #0088cc" href="https://xing-hu.github.io/">Xing Hu</a>
                     </td>
@@ -80,9 +80,9 @@
                     <td style="padding:5px" width="100px" align="center"><img src="data/logos/CQU.png" width="100%"></td>
                     <td>
                         <b>Chongqing University</b>
-                        <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Aug, 2021 - Jun, 2025</span>
+                        <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep, 2021 - Jun, 2025</span>
                         <br> B.E. in Computer Science and Technology
-                        <br> GPA: 90/100
+                        <br> GPA: 3.967/4.0
                     </td>
                 </tr>
             </tbody>
@@ -91,58 +91,77 @@
 
 
     <div class="w3-container w3-card w3-white w3-margin-bottom" id="publications">
-        <h2><b>Selected Publications</b> 
-          <!-- <a href='https://scholar.google.com/citations?user=4yD2aTkAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLi-Jinsong%2Fli-jinsong.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=ffffff&color=5383ec&style=plastic&label=Google Scholar Citations"></a></h2> -->
-        <!-- <font size="4"><b>First Author & Co-first Author</b></font> ( <font color=#bf0000><b>*</b></font> equal contribution, <font color=#bf0000><b>&dagger;</b></font> corresponding authors) -->
-          <!-- <font size="4"><b>First Author & Co-first Author</b></font> ( <font color=#bf0000><b>*</b></font> equal contribution, <font color=#bf0000><b>&dagger;</b></font> corresponding authors) -->
-        <div class="w3-container>" >To be continue...</div>
+        <h2><b>Selected Publications</b></h2>
         <table width="100%" align="left" border="0" cellpadding="15">
-          
-          <!-- <tbody>
+          <tbody>
             <tr>
-                <td style="padding:5px" width="150px" align="center"><img src="data/paper/sharegpt4video.png" width="100%"></td>
-                <td>
-                  <b>ShareGPT4Video: Improving Video Understanding and Generation with Better Captions</b>
-                  <br>
-                  <i>Lin Chen<font color=#bf0000><b>*</b></font>, Xilin Wei<font color=#bf0000><b>*</b></font>, <b><u>Jinsong Li<font color=#bf0000><b>*</b></font></u></b>, Xiaoyi Dong, Pan Zhang, Yuhang Zang, Zehui Chen, Haodong Duan, Bin Lin, Zhenyu Tang, Li Yuan, Yu Qiao, Dahua Lin, Feng Zhao<font color=#bf0000><b><sup>&dagger;</sup></b></font>, Jiaqi Wang<font color=#bf0000><b><sup>&dagger;</sup></b></font></i>
-                  <br>
-                  <b>NeurIPS 2024 D&B Track</b> | 
-                  <a style="color: #0088cc" href="https://arxiv.org/abs/2406.04325">Paper</a> | 
-                  <a style="color: #0088cc" href="https://sharegpt4video.github.io/">Project Page</a> | 
-                  <a href='https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=4yD2aTkAAAAJ&citation_for_view=4yD2aTkAAAAJ:LkGwnXOMwfcC'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLi-Jinsong%2Fli-jinsong.github.io@google-scholar-stats%2F4yD2aTkAAAAJ:LkGwnXOMwfcC_shieldsio.json&labelColor=ffffff&color=5383ec&style=plastic&label=Citations"></a> | 
-                  <a href='https://github.com/ShareGPT4Omni/ShareGPT4Video'><img src="https://img.shields.io/github/stars/ShareGPT4Omni/ShareGPT4Video"></a>
-                </td>
-            </tr>
-            <tr>
-              <td style="padding:5px" width="150px" align="center"><img src="data/paper/mmstar.png" width="100%"></td>
+              <td style="padding:5px" width="230px" align="center"><img src="data/paper/icse2027-radar.png" width="100%"></td>
               <td>
-                <b>Are We on the Right Way for Evaluating Large Vision-Language Models?</b>
+                <b>Bottleneck-Constrained Code Generation: Hard Profiling Gates for LLM GPU Kernel Optimization</b>
                 <br>
-                <i>Lin Chen<font color=#bf0000><b>*</b></font>, <b><u>Jinsong Li<font color=#bf0000><b>*</b></font></u></b>, Xiaoyi Dong, Pan Zhang, Yuhang Zang, Zehui Chen, Haodong Duan, Jiaqi Wang<font color=#bf0000><b><sup>&dagger;</sup></b></font>, Yu Qiao, Dahua Lin, Feng Zhao<font color=#bf0000><b><sup>&dagger;</sup></b></font></i>
+                <i><b><u>Fanjing Luo</u></b>, Siqi Wang, Xing Hu<font color=#bf0000><b><sup>*</sup></b></font>, Xin Xia<font color=#bf0000><b><sup>*</sup></b></font></i>
                 <br>
-                <b>NeurIPS 2024</b> | 
-                <a style="color: #0088cc" href="https://arxiv.org/abs/2403.20330">Paper</a> | 
-                <a style="color: #0088cc" href="https://mmstar-benchmark.github.io/">Project Page</a> |
-                <a href='https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=4yD2aTkAAAAJ&citation_for_view=4yD2aTkAAAAJ:ufrVoPGSRksC'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLi-Jinsong%2Fli-jinsong.github.io@google-scholar-stats%2F4yD2aTkAAAAJ:ufrVoPGSRksC_shieldsio.json&labelColor=ffffff&color=5383ec&style=plastic&label=Citations"></a> | 
-                <a href='https://github.com/MMStar-Benchmark/MMStar'><img src="https://img.shields.io/github/stars/MMStar-Benchmark/MMStar"></a>
+                <b>ICSE 2027</b> (CCF-A)
               </td>
             </tr>
             <tr>
-              <td style="padding:5px" width="150px" align="center"><img src="data/paper/sharegpt4v.png" width="100%"></td>
+              <td style="padding:5px" width="230px" align="center"><img src="data/paper/ase2026-gpu-opt.png" width="100%"></td>
               <td>
-                <b>ShareGPT4V: Improving Large Multi-modal Models with Better Captions</b>
+                <b>Bridging the Gap between Intent and Impact: An Empirical Study of GPU Optimizations in Deep Learning Frameworks</b>
                 <br>
-                <i>Lin Chen<font color=#bf0000><b>*</b></font>, <b><u>Jinsong Li<font color=#bf0000><b>*</b></font></u></b>, Xiaoyi Dong, Pan Zhang, Conghui He, Jiaqi Wang, Feng Zhao<font color=#bf0000><b><sup>&dagger;</sup></b></font>, Dahua Lin<font color=#bf0000><b><sup>&dagger;</sup></b></font></i>
+                <i>Siqi Wang, <b><u>Fanjing Luo</u></b>, Xing Hu<font color=#bf0000><b><sup>*</sup></b></font>, Xinyu Wang<font color=#bf0000><b><sup>*</sup></b></font>, Xin Xia</i>
                 <br>
-                <b>ECCV 2024</b> | 
-                <a style="color: #0088cc" href="https://arxiv.org/abs/2311.12793">Paper</a> | 
-                <a style="color: #0088cc" href="https://sharegpt4v.github.io/">Project Page</a> | 
-                <a href='https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=4yD2aTkAAAAJ&citation_for_view=4yD2aTkAAAAJ:qjMakFHDy7sC'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLi-Jinsong%2Fli-jinsong.github.io@google-scholar-stats%2F4yD2aTkAAAAJ:qjMakFHDy7sC_shieldsio.json&labelColor=ffffff&color=5383ec&style=plastic&label=Citations"></a> | 
-                <a href='https://github.com/InternLM/InternLM-XComposer/tree/main/projects/ShareGPT4V'><img src="https://img.shields.io/github/stars/InternLM/InternLM-XComposer"></a>
+                <b>ASE 2026</b> (CCF-A)
               </td>
             </tr>
-          </tbody> -->
+          </tbody>
         </table>
+    </div>
+
+
+    <div class="w3-container w3-card w3-white w3-margin-bottom" id="opensource">
+        <h2><b>Selected Open Source</b></h2>
+        <table width="100%" border="0" cellpadding="5">
+          <tbody>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://github.com/SaladDay/cc-switch-cli">CC-Switch-CLI</a></b> (Author) &amp; <b><a style="color: #0088cc" href="https://github.com/farion1231/cc-switch">CC-Switch</a></b> (#2 Maintainer) — Multi-agent config &amp; proxy runtime
+                &nbsp;<a href="https://github.com/SaladDay/cc-switch-cli"><img src="https://img.shields.io/github/stars/SaladDay/cc-switch-cli?style=social" style="vertical-align:middle"></a>
+                &nbsp;<a href="https://github.com/farion1231/cc-switch"><img src="https://img.shields.io/github/stars/farion1231/cc-switch?style=social" style="vertical-align:middle"></a>
+              </td>
+            </tr>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://github.com/MiniMax-AI/minimax-code">MiniMax Code</a></b> (#2 Contributor) — Open-source agentic coding harness &amp; multi-surface runtime
+                &nbsp;<a href="https://github.com/MiniMax-AI/minimax-code"><img src="https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=social" style="vertical-align:middle"></a>
+              </td>
+            </tr>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://github.com/SaladDay/pi-from-scratch">Pi from Scratch</a></b> (Author) — Minimal coding agent built from scratch in ~600 lines of TypeScript
+                &nbsp;<a href="https://github.com/SaladDay/pi-from-scratch"><img src="https://img.shields.io/github/stars/SaladDay/pi-from-scratch?style=social" style="vertical-align:middle"></a>
+              </td>
+            </tr>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://github.com/tommy0103/obelisk">Obelisk</a></b> (Core Contributor) — Open-source cross-agent context &amp; execution memory engine
+                &nbsp;<a href="https://github.com/tommy0103/obelisk"><img src="https://img.shields.io/github/stars/tommy0103/obelisk?style=social" style="vertical-align:middle"></a>
+              </td>
+            </tr>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://github.com/MiniMax-AI/OpenAgentCore">OpenAgentCore</a></b> (#1 Contributor) — Open-source, self-hosted Managed Agents execution platform
+                &nbsp;<a href="https://github.com/MiniMax-AI/OpenAgentCore"><img src="https://img.shields.io/github/stars/MiniMax-AI/OpenAgentCore?style=social" style="vertical-align:middle"></a>
+              </td>
+            </tr>
+            <tr>
+              <td align="left">
+                ◆ <b><a style="color: #0088cc" href="https://minimax.cn/blog/m4-goldbach">M4 Fleet</a></b> (Author) — 2,000-agent Lean 4 formal proving system for Goldbach Conjecture (523 lemmas proved, featured on MiniMax Blog &amp; Zhihu Daily)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <br>
     </div>
 
 
@@ -150,33 +169,30 @@
         <h2><b>Selected Awards</b></h2>
         <table width="100%" border="0" cellpadding="5">
           <tbody>
-            <!-- <tr>
-              <td width="80%" align="left">◆ Postgraduate Studentship Award, <i><a href="https://www.cuhk.edu.hk/english/index.html">The Chinese University of Hong Kong</a></i></td>
-              <td align="right">2024 - 2028</td>
+            <tr>
+              <td width="80%" align="left">◆ <b>National Scholarship <font color=#bf0000><b>× 2</b></font> (Graduate &amp; Undergraduate), <i><a href="http://en.moe.gov.cn/">Ministry of Education of China</a></i></b></td>
+              <td align="right"><b>2023, 2026</b></td>
             </tr>
             <tr>
-              <td width="80%" align="left">◆ Outstanding Graduate, <i><a href="https://www.xjtu.edu.cn/">Xi'an Jiaotong University</a></i></td>
-              <td align="right">2024</td>
-            </tr> -->
-
+              <td width="80%" align="left">◆ <b>Best Individual Open-Source Contributor, <i>World Internet Conference Wuzhen Summit</i></b></td>
+              <td align="right"><b>2025</b></td>
+            </tr>
             <tr>
-              <td width="80%" align="left">◆ <b>Huawei Scholarship, <i><a href="https://sxic.cqu.edu.cn/content/news-detail?type=news&params=e26762ebd3414c45a257b39b36e2949b&menuIds=64,66">Huawei Technologies Co.</a></i></td></b>
+              <td width="80%" align="left">◆ <b>Xiaomi Grand Prize Scholarship, <i><a href="https://www.cqu.edu.cn/">Chongqing University</a></i></b></td>
               <td align="right"><b>2024</b></td>
             </tr>
-
             <tr>
-              <td width="80%" align="left">◆ <b>National 2<sup>st</sup> Prize, <i><a href="https://nercbds.tsinghua.edu.cn/bdc/">BDC, China Collegiate Computing Contest</a></i></b></td>
+              <td width="80%" align="left">◆ <b>Huawei Scholarship, <i><a href="https://sxic.cqu.edu.cn/content/news-detail?type=news&params=e26762ebd3414c45a257b39b36e2949b&menuIds=64,66">Huawei Technologies Co.</a></i></b></td>
+              <td align="right"><b>2024</b></td>
+            </tr>
+            <tr>
+              <td width="80%" align="left">◆ <b>National 2<sup>nd</sup> Prize, <i><a href="https://nercbds.tsinghua.edu.cn/bdc/">BDC, China Collegiate Computing Contest</a></i></b></td>
               <td align="right"><b>2023</b></td>
             </tr>
             <tr>
-              <td width="80%" align="left">◆ <b>National 2<sup>st</sup> Prize, <i><a href="https://www.mcm.edu.cn/">CUMCM(China Undergraduate Mathematical Contest in Modeling)</a></i></b></td>
+              <td width="80%" align="left">◆ <b>National 2<sup>nd</sup> Prize, <i><a href="https://www.mcm.edu.cn/">CUMCM(China Undergraduate Mathematical Contest in Modeling)</a></i></b></td>
               <td align="right"><b>2023</b></td>
             </tr>
-            <tr>
-              <td width="80%" align="left">◆ <b>National scholarship , <i><a href="http://en.moe.gov.cn/">Ministry of Education of the People's Republic of China</a></i></b></td>
-              <td align="right"><b>2023</b></td>
-            </tr>
-            
             <tr>
               <td width="80%" align="left">◆ <b>Tang Zhongying Moral Education Scholarship <font color=#bf0000><b>× 3</b></font>, <i><a href="http://www.cyrustangfoundation.org.cn/">cyrustangfoundation.org</a></i></b></td>
               <td align="right"><b>2021, 2022, 2023</b></td>
@@ -196,64 +212,28 @@
         <table width="100%" border="0" cellpadding="15">
           <tbody>
             <tr>
+                <td style="padding:5px" width="100px" align="center"><img src="data/logos/minimax.png" width="85%" class="w3-round"></td>
+                <td>
+                    <b>MiniMax</b>
+                    <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Aug, 2026 - present</span>
+                    <br> Researcher, Agent &amp; Agent Infrastructure.
+                </td>
+            </tr>
+            <tr>
                 <td style="padding:5px" width="100px" align="center"><img src="data/logos/mindspore.png" width="110%"></td>
                 <td>
-                    <b>Mindspore, Huawei & iscas</b>
-                    <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Apr, 2024 - present</span>
+                    <b>Mindspore, Huawei &amp; iscas</b>
+                    <br><span class="w3-text-black"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Apr, 2024 - Aug, 2024</span>
                     <br> Model Development and Research, especially in NLP.
-                    <!-- <br> Supervised by Dr. <a style="color: #0088cc" href="https://myownskyw7.github.io/">Jiaqi Wang</a> -->
                 </td>
             </tr>
           </tbody>
         </table>
     </div>
-
-
-    <div class="w3-container w3-card w3-white w3-margin-bottom" id="services">
-        <h2><b>Selected Services</b></h2>
-        <!-- <b>Conference Reviewer</b>
-        <table width="100%" border="0" cellpadding="5">
-          <tbody>
-            <tr>
-              <td width="80%" align="left">◆ 
-            </tr>
-          </tbody>
-        </table><br> -->
-        <b>Teaching Assistant</b>
-        <table width="100%" border="0" cellpadding="5">
-          <tbody>
-            <tr>
-              <td width="80%" align="left">◆ Computer Network, <i><a href="hhttps://www.cqu.edu.cn/">Chongqing University</a></i></td>
-              <td align="right">2024 Fall</td>
-            </tr>
-            <tr>
-              <td width="80%" align="left">◆ OS, <i><a href="hhttps://www.cqu.edu.cn/">Chongqing University</a></i></td>
-              <td align="right">2024 Spring</td>
-            </tr>
-            <tr>
-              <td width="80%" align="left">◆ Database System, <i><a href="hhttps://www.cqu.edu.cn/">Chongqing University</a></i></td>
-              <td align="right">2024 Spring</td>
-            </tr>
-          </tbody>
-        </table>
-        <b>Class President</b>
-        <table width="100%" border="0" cellpadding="5">
-          <tbody>
-            <tr>
-              <td width="80%" align="left">◆ CS001(Honors Class), <i><a href="hhttps://www.cqu.edu.cn/">Chongqing University</a></i></td>
-              <td align="right">Aug, 2022 - Jun, 2025</td>
-            </tr>
-          </tbody>
-        </table>  
-        <br>
-    </div>
-    
-    <!-- <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=000000&w=300&t=tt&d=UjXhcvu-8_Cjo-HXyQHhyJzJuenCBLSD38-lms7aZHE&co=f1f1f1&ct=000000&cmo=3273f6&cmn=3acc3a"></script> -->
     
     <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=080808&w=300&t=tt&d=do6OvgsWdz3huuFKbwBZ7RC1CDzoPHQFuPHhNxHbiSo&co=f1f1f1&ct=808080&cmo=3acc3a&cmn=ff5353'></script>
     
   </div>
-</div>
   
 </body>
 </html>
